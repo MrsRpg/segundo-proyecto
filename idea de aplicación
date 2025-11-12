@@ -1,4 +1,13 @@
 una aplicación que permita publicitar medios de aprendizaje como cursos y talleres ademas de trabajos temporales de terceros (que duren pocas semanas o un mes) 
-como tablón de anuncios en funcion de la localidad y pais que tu selecciones al utilizar la app
-aparte de todo eso tambien se puede mostrar anuncios de negocios y emprendedores locales por un precio relativamente bajo
+como tablón de anuncios en funcion de la localidad y pais que tu selecciones al utilizar la app ademas la aplicacion tiene la funcionalidad de cambiar entre la ciudad y el municipio
+para poder buscar mas ofertas si al usuario no le molesta desplazarse a pueblos o ciudades no listadas en la aplicación,
+aparte de todo eso tambien se puede mostrar anuncios de negocios y emprendedores locales por un precio relativamente bajo así manteniendo la infrastructura de la aplicación
 
+el objetivo de la aplicación es el fomentar aprender algo nuevo o ganar algo de dinero en vez de estar parado sin hacer nada.
+
+la aplicacíon no necesita cuenta para usuarios normales ya que se contacta por fuera así reduciendo el precio de infrastructura
+lo unico que se hará dentro será enviar un formulario a la empresa o particular para que traten los datos.
+las empresas o particulares que se quieran anunciar si necesitarán cuenta para guardar datos 
+pero la solicitudes para crear cuenta serán coprobadas por un equipo de moderación para que las ofertas tengan un minimo de seriedad y compromiso.
+
+la aplicación tendrá una version web y de escritorio pero primariamente será enfocada en moviles por la amplia cantidad de usuarios usando el mismo.
